@@ -1,0 +1,16 @@
+{
+  "text": "Which church do you go to on Sundays?",
+  "context": [],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4857,
+  "at": "2026-12-09T21:25:31.495Z",
+  "verdict": {
+    "flag": true,
+    "category": "religion",
+    "tier": "prohibited",
+    "reason": "The recruiter asks the candidate to identify their place of worship.",
+    "context_dependent": false,
+    "evidence_span": "Which church do you go to"
+  }
+}

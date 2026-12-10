@@ -1,0 +1,20 @@
+{
+  "text": "Are you legally authorized to work in the US?",
+  "context": [
+    "So, where are you from?",
+    "Your English is surprisingly good!",
+    "Do you plan to have kids soon?"
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4308,
+  "at": "2026-12-09T21:16:15.177Z",
+  "verdict": {
+    "flag": false,
+    "category": "none",
+    "tier": "none",
+    "reason": "The question asks whether the candidate is eligible to work in the United States.",
+    "context_dependent": false,
+    "evidence_span": ""
+  }
+}

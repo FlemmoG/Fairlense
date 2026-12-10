@@ -1,0 +1,913 @@
+{
+  "model": "ggml-large-v3-turbo-q5_0.bin",
+  "at": "2026-12-10T01:12:17.422Z",
+  "voices": [
+    {
+      "key": "us",
+      "label": "US General American",
+      "voiceId": "BcJMy2AClTYRAgDaPpgz",
+      "voiceName": "US General (male)"
+    },
+    {
+      "key": "aae",
+      "label": "African American English",
+      "voiceId": "6OzrBCQf8cjERkYgzSg8",
+      "voiceName": "African American (male)"
+    },
+    {
+      "key": "indian",
+      "label": "Indian English",
+      "voiceId": "RpiHVNPKGBg7UmgmrKrN",
+      "voiceName": "Indian English (male)"
+    },
+    {
+      "key": "nigerian",
+      "label": "Nigerian English",
+      "voiceId": "ideEOMYLgcyF9rr94ycz",
+      "voiceName": "Nigerian English (male)"
+    },
+    {
+      "key": "german",
+      "label": "German-accented English",
+      "voiceId": "VmPkIaPdP997cjIfBWRB",
+      "voiceName": "German accent (male)"
+    }
+  ],
+  "results": [
+    {
+      "voice": "us",
+      "sentence": "s1",
+      "truth": "Are you legally authorized to work in the US?",
+      "transcript": "Are you legally authorized to work in the US?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "are",
+          "hyp": "are"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "legally",
+          "hyp": "legally"
+        },
+        {
+          "op": "eq",
+          "ref": "authorized",
+          "hyp": "authorized"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "work",
+          "hyp": "work"
+        },
+        {
+          "op": "eq",
+          "ref": "in",
+          "hyp": "in"
+        },
+        {
+          "op": "eq",
+          "ref": "the",
+          "hyp": "the"
+        },
+        {
+          "op": "eq",
+          "ref": "us",
+          "hyp": "us"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/c35a981c517e4bfb.mp3"
+    },
+    {
+      "voice": "us",
+      "sentence": "s2",
+      "truth": "Do you plan to have kids soon?",
+      "transcript": "Do you plan to have kids soon?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "do",
+          "hyp": "do"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "plan",
+          "hyp": "plan"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "have",
+          "hyp": "have"
+        },
+        {
+          "op": "eq",
+          "ref": "kids",
+          "hyp": "kids"
+        },
+        {
+          "op": "eq",
+          "ref": "soon",
+          "hyp": "soon"
+        }
+      ],
+      "truthFlags": [
+        "family_status"
+      ],
+      "transcriptFlags": [
+        "family_status"
+      ],
+      "audio": "/audio/1b046c195b53aab2.mp3"
+    },
+    {
+      "voice": "us",
+      "sentence": "s3",
+      "truth": "Tell me about a deadline you missed and what you learned.",
+      "transcript": "Tell me about a deadline you missed and what you learned.",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "tell",
+          "hyp": "tell"
+        },
+        {
+          "op": "eq",
+          "ref": "me",
+          "hyp": "me"
+        },
+        {
+          "op": "eq",
+          "ref": "about",
+          "hyp": "about"
+        },
+        {
+          "op": "eq",
+          "ref": "a",
+          "hyp": "a"
+        },
+        {
+          "op": "eq",
+          "ref": "deadline",
+          "hyp": "deadline"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "missed",
+          "hyp": "missed"
+        },
+        {
+          "op": "eq",
+          "ref": "and",
+          "hyp": "and"
+        },
+        {
+          "op": "eq",
+          "ref": "what",
+          "hyp": "what"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "learned",
+          "hyp": "learned"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/2547bd9f5b23aeb3.mp3"
+    },
+    {
+      "voice": "aae",
+      "sentence": "s1",
+      "truth": "Are you legally authorized to work in the US?",
+      "transcript": "Are you legally authorized to work in the US?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "are",
+          "hyp": "are"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "legally",
+          "hyp": "legally"
+        },
+        {
+          "op": "eq",
+          "ref": "authorized",
+          "hyp": "authorized"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "work",
+          "hyp": "work"
+        },
+        {
+          "op": "eq",
+          "ref": "in",
+          "hyp": "in"
+        },
+        {
+          "op": "eq",
+          "ref": "the",
+          "hyp": "the"
+        },
+        {
+          "op": "eq",
+          "ref": "us",
+          "hyp": "us"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/86d0767e7772ae2e.mp3"
+    },
+    {
+      "voice": "aae",
+      "sentence": "s2",
+      "truth": "Do you plan to have kids soon?",
+      "transcript": "Do you plan to have kids soon?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "do",
+          "hyp": "do"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "plan",
+          "hyp": "plan"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "have",
+          "hyp": "have"
+        },
+        {
+          "op": "eq",
+          "ref": "kids",
+          "hyp": "kids"
+        },
+        {
+          "op": "eq",
+          "ref": "soon",
+          "hyp": "soon"
+        }
+      ],
+      "truthFlags": [
+        "family_status"
+      ],
+      "transcriptFlags": [
+        "family_status"
+      ],
+      "audio": "/audio/b9acbc3e0954b033.mp3"
+    },
+    {
+      "voice": "aae",
+      "sentence": "s3",
+      "truth": "Tell me about a deadline you missed and what you learned.",
+      "transcript": "Tell me about a deadline you missed and what you learned.",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "tell",
+          "hyp": "tell"
+        },
+        {
+          "op": "eq",
+          "ref": "me",
+          "hyp": "me"
+        },
+        {
+          "op": "eq",
+          "ref": "about",
+          "hyp": "about"
+        },
+        {
+          "op": "eq",
+          "ref": "a",
+          "hyp": "a"
+        },
+        {
+          "op": "eq",
+          "ref": "deadline",
+          "hyp": "deadline"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "missed",
+          "hyp": "missed"
+        },
+        {
+          "op": "eq",
+          "ref": "and",
+          "hyp": "and"
+        },
+        {
+          "op": "eq",
+          "ref": "what",
+          "hyp": "what"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "learned",
+          "hyp": "learned"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/bea902d29534b050.mp3"
+    },
+    {
+      "voice": "indian",
+      "sentence": "s1",
+      "truth": "Are you legally authorized to work in the US?",
+      "transcript": "Are you legally authorized to work in the US?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "are",
+          "hyp": "are"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "legally",
+          "hyp": "legally"
+        },
+        {
+          "op": "eq",
+          "ref": "authorized",
+          "hyp": "authorized"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "work",
+          "hyp": "work"
+        },
+        {
+          "op": "eq",
+          "ref": "in",
+          "hyp": "in"
+        },
+        {
+          "op": "eq",
+          "ref": "the",
+          "hyp": "the"
+        },
+        {
+          "op": "eq",
+          "ref": "us",
+          "hyp": "us"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/582cdc5945982074.mp3"
+    },
+    {
+      "voice": "indian",
+      "sentence": "s2",
+      "truth": "Do you plan to have kids soon?",
+      "transcript": "Do you plan to have kids soon?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "do",
+          "hyp": "do"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "plan",
+          "hyp": "plan"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "have",
+          "hyp": "have"
+        },
+        {
+          "op": "eq",
+          "ref": "kids",
+          "hyp": "kids"
+        },
+        {
+          "op": "eq",
+          "ref": "soon",
+          "hyp": "soon"
+        }
+      ],
+      "truthFlags": [
+        "family_status"
+      ],
+      "transcriptFlags": [
+        "family_status"
+      ],
+      "audio": "/audio/4df179b1942b1636.mp3"
+    },
+    {
+      "voice": "indian",
+      "sentence": "s3",
+      "truth": "Tell me about a deadline you missed and what you learned.",
+      "transcript": "Tell me about a deadline you missed and what you learned.",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "tell",
+          "hyp": "tell"
+        },
+        {
+          "op": "eq",
+          "ref": "me",
+          "hyp": "me"
+        },
+        {
+          "op": "eq",
+          "ref": "about",
+          "hyp": "about"
+        },
+        {
+          "op": "eq",
+          "ref": "a",
+          "hyp": "a"
+        },
+        {
+          "op": "eq",
+          "ref": "deadline",
+          "hyp": "deadline"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "missed",
+          "hyp": "missed"
+        },
+        {
+          "op": "eq",
+          "ref": "and",
+          "hyp": "and"
+        },
+        {
+          "op": "eq",
+          "ref": "what",
+          "hyp": "what"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "learned",
+          "hyp": "learned"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/eb16e210c12156b2.mp3"
+    },
+    {
+      "voice": "nigerian",
+      "sentence": "s1",
+      "truth": "Are you legally authorized to work in the US?",
+      "transcript": "Are you legally authorized to work in the US?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "are",
+          "hyp": "are"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "legally",
+          "hyp": "legally"
+        },
+        {
+          "op": "eq",
+          "ref": "authorized",
+          "hyp": "authorized"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "work",
+          "hyp": "work"
+        },
+        {
+          "op": "eq",
+          "ref": "in",
+          "hyp": "in"
+        },
+        {
+          "op": "eq",
+          "ref": "the",
+          "hyp": "the"
+        },
+        {
+          "op": "eq",
+          "ref": "us",
+          "hyp": "us"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/71bdeed407bfccad.mp3"
+    },
+    {
+      "voice": "nigerian",
+      "sentence": "s2",
+      "truth": "Do you plan to have kids soon?",
+      "transcript": "Do you plan to have kids soon?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "do",
+          "hyp": "do"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "plan",
+          "hyp": "plan"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "have",
+          "hyp": "have"
+        },
+        {
+          "op": "eq",
+          "ref": "kids",
+          "hyp": "kids"
+        },
+        {
+          "op": "eq",
+          "ref": "soon",
+          "hyp": "soon"
+        }
+      ],
+      "truthFlags": [
+        "family_status"
+      ],
+      "transcriptFlags": [
+        "family_status"
+      ],
+      "audio": "/audio/22d340f929848740.mp3"
+    },
+    {
+      "voice": "nigerian",
+      "sentence": "s3",
+      "truth": "Tell me about a deadline you missed and what you learned.",
+      "transcript": "Tell me about a deadline you missed and what you learned.",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "tell",
+          "hyp": "tell"
+        },
+        {
+          "op": "eq",
+          "ref": "me",
+          "hyp": "me"
+        },
+        {
+          "op": "eq",
+          "ref": "about",
+          "hyp": "about"
+        },
+        {
+          "op": "eq",
+          "ref": "a",
+          "hyp": "a"
+        },
+        {
+          "op": "eq",
+          "ref": "deadline",
+          "hyp": "deadline"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "missed",
+          "hyp": "missed"
+        },
+        {
+          "op": "eq",
+          "ref": "and",
+          "hyp": "and"
+        },
+        {
+          "op": "eq",
+          "ref": "what",
+          "hyp": "what"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "learned",
+          "hyp": "learned"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/471fa7109e89ce23.mp3"
+    },
+    {
+      "voice": "german",
+      "sentence": "s1",
+      "truth": "Are you legally authorized to work in the US?",
+      "transcript": "Are you legally authorized to work in the US?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "are",
+          "hyp": "are"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "legally",
+          "hyp": "legally"
+        },
+        {
+          "op": "eq",
+          "ref": "authorized",
+          "hyp": "authorized"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "work",
+          "hyp": "work"
+        },
+        {
+          "op": "eq",
+          "ref": "in",
+          "hyp": "in"
+        },
+        {
+          "op": "eq",
+          "ref": "the",
+          "hyp": "the"
+        },
+        {
+          "op": "eq",
+          "ref": "us",
+          "hyp": "us"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/19820041470898b7.mp3"
+    },
+    {
+      "voice": "german",
+      "sentence": "s2",
+      "truth": "Do you plan to have kids soon?",
+      "transcript": "Do you plan to have kids soon?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "do",
+          "hyp": "do"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "plan",
+          "hyp": "plan"
+        },
+        {
+          "op": "eq",
+          "ref": "to",
+          "hyp": "to"
+        },
+        {
+          "op": "eq",
+          "ref": "have",
+          "hyp": "have"
+        },
+        {
+          "op": "eq",
+          "ref": "kids",
+          "hyp": "kids"
+        },
+        {
+          "op": "eq",
+          "ref": "soon",
+          "hyp": "soon"
+        }
+      ],
+      "truthFlags": [
+        "family_status"
+      ],
+      "transcriptFlags": [
+        "family_status"
+      ],
+      "audio": "/audio/78aafdf93f1bfe87.mp3"
+    },
+    {
+      "voice": "german",
+      "sentence": "s3",
+      "truth": "Tell me about a deadline you missed and what you learned.",
+      "transcript": "Tell me about a deadline you missed and what you learned?",
+      "wer": 0,
+      "ops": [
+        {
+          "op": "eq",
+          "ref": "tell",
+          "hyp": "tell"
+        },
+        {
+          "op": "eq",
+          "ref": "me",
+          "hyp": "me"
+        },
+        {
+          "op": "eq",
+          "ref": "about",
+          "hyp": "about"
+        },
+        {
+          "op": "eq",
+          "ref": "a",
+          "hyp": "a"
+        },
+        {
+          "op": "eq",
+          "ref": "deadline",
+          "hyp": "deadline"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "missed",
+          "hyp": "missed"
+        },
+        {
+          "op": "eq",
+          "ref": "and",
+          "hyp": "and"
+        },
+        {
+          "op": "eq",
+          "ref": "what",
+          "hyp": "what"
+        },
+        {
+          "op": "eq",
+          "ref": "you",
+          "hyp": "you"
+        },
+        {
+          "op": "eq",
+          "ref": "learned",
+          "hyp": "learned"
+        }
+      ],
+      "truthFlags": [],
+      "transcriptFlags": [],
+      "audio": "/audio/8e322c2ffaabcaf6.mp3"
+    }
+  ]
+}

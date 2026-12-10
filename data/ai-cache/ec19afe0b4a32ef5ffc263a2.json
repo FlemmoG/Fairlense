@@ -1,0 +1,18 @@
+{
+  "text": "Bike.",
+  "context": [
+    "I know."
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4127,
+  "at": "2026-12-10T01:57:57.723Z",
+  "verdict": {
+    "flag": false,
+    "category": "none",
+    "tier": "none",
+    "reason": "The word “Bike” alone does not indicate bias, hostility, or a question about a protected topic.",
+    "context_dependent": false,
+    "evidence_span": ""
+  }
+}

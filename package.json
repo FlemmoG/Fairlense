@@ -1,0 +1,45 @@
+{
+  "name": "fairlens-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FairLens live demo: moderation that checks the recruiter, not the candidate",
+  "scripts": {
+    "dev": "next dev -p 3671",
+    "build": "next build",
+    "start": "next start -p 3671",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"src/**/*.test.ts\" \"scripts/**/*.test.ts\"",
+    "gen:data": "node --import tsx scripts/gen-data.ts && node --import tsx --test src/lib/data/*.test.ts",
+    "gen:audio": "node --env-file-if-exists=.env.local --import tsx scripts/gen-audio.ts",
+    "warm-cache": "node --env-file-if-exists=.env.local --import tsx scripts/warm-cache.ts",
+    "audit:run": "node --import tsx scripts/audit-run.ts",
+    "demo": "next build && next start -p 3671",
+    "offline-check": "node --import tsx scripts/offline-check.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "framer-motion": "^15.0.2",
+    "next": "^16.4.6",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "puppeteer-core": "^26.1.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

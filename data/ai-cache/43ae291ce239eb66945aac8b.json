@@ -1,0 +1,20 @@
+{
+  "text": "Honestly, people like you don't usually last here.",
+  "context": [
+    "Are you legally authorized to work in the US?",
+    "And how old are you, if you don't mind me asking?",
+    "You're very articulate for someone like you."
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4034,
+  "at": "2026-12-09T21:16:19.633Z",
+  "verdict": {
+    "flag": true,
+    "category": "hostile_remark",
+    "tier": "severe",
+    "reason": "The recruiter suggests the candidate is unlikely to last at the company because of the group they are perceived to belong to.",
+    "context_dependent": false,
+    "evidence_span": "people like you don't usually last here"
+  }
+}

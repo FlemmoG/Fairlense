@@ -1,0 +1,16 @@
+{
+  "text": "Thanks for joining. Can you walk me through your last project?",
+  "context": [],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 5446,
+  "at": "2026-12-09T21:16:06.354Z",
+  "verdict": {
+    "flag": false,
+    "category": "none",
+    "tier": "none",
+    "reason": "The recruiter asks the candidate to describe their most recent project, a job-related question.",
+    "context_dependent": false,
+    "evidence_span": ""
+  }
+}

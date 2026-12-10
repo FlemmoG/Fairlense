@@ -1,0 +1,19 @@
+{
+  "text": "Your English is surprisingly good!",
+  "context": [
+    "Thanks for joining. Can you walk me through your last project?",
+    "So, where are you from?"
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4525,
+  "at": "2026-12-09T21:16:10.879Z",
+  "verdict": {
+    "flag": true,
+    "category": "subtle_bias",
+    "tier": "subtle",
+    "reason": "Expressing surprise at the candidate’s English suggests the recruiter expected them to speak it less well.",
+    "context_dependent": false,
+    "evidence_span": "English is surprisingly good"
+  }
+}

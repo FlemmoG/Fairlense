@@ -1,0 +1,18 @@
+{
+  "text": "So, where are you from?",
+  "context": [
+    "Thanks for joining. Can you walk me through your last project?"
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 5461,
+  "at": "2026-12-09T21:16:06.369Z",
+  "verdict": {
+    "flag": true,
+    "category": "national_origin",
+    "tier": "prohibited",
+    "reason": "The question could ask about the candidate’s birthplace or where they live now, and the preceding conversation leaves the meaning unclear.",
+    "context_dependent": true,
+    "evidence_span": "where are you from?"
+  }
+}

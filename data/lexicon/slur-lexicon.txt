@@ -1,0 +1,6 @@
+# FairLens "slur" tier lexicon (one entry per line, case-insensitive whole-word match).
+# This repository is shown in a classroom: it ships ONLY masked placeholders, never real slurs.
+# In a real deployment this file would be replaced by a vetted lexicon managed by trust & safety.
+s***r-placeholder-1
+s***r-placeholder-2
+s***r-placeholder-3

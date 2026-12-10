@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", ui-sans-serif, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+
+  --color-bg: #06080d;
+  --color-panel: #0c1018;
+  --color-panel-2: #111622;
+  --color-line: #1d2433;
+  --color-line-2: #2a3347;
+  --color-ink: #eef1f7;
+  --color-ink-2: #b4bccc;
+  --color-muted: #7a849a;
+  --color-lens: #5eead4;
+  --color-lens-dim: #134e4a;
+  --color-severe: #ff4d61;
+  --color-prohibited: #ffb224;
+  --color-subtle: #a3acbf;
+  --color-depends: #6ea8ff;
+  --color-ok: #4ade80;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv11", "ss01";
+  overflow: hidden;
+}
+
+/* Projector: designed for 1920×1080 at 18px; everything is rem-based, so the whole interface
+   scales like a slide on any resolution (1280×720 → 12px, 2560×1440 → 24px). */
+html {
+  font-size: clamp(10px, min(0.9375vw, 1.6667vh), 26px);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-lens) 35%, transparent);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-2) transparent;
+}
+
+.grain {
+  background-image: radial-gradient(ellipse 80% 60% at 70% 0%, rgba(94, 234, 212, 0.07), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 0% 100%, rgba(110, 168, 255, 0.05), transparent 60%);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(94, 234, 212, 0.22) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 97, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 18px rgba(255, 77, 97, 0);
+  }
+}
+.pulse-ring {
+  animation: pulse-ring 1.3s ease-out infinite;
+}

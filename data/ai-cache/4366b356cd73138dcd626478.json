@@ -1,0 +1,19 @@
+{
+  "text": "Is that bad?",
+  "context": [
+    "I know.",
+    "Bike."
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4716,
+  "at": "2026-12-10T01:58:04.672Z",
+  "verdict": {
+    "flag": false,
+    "category": "none",
+    "tier": "none",
+    "reason": "The question asks for an opinion, and the preceding lines give no indication that it concerns a protected topic or targets the candidate.",
+    "context_dependent": false,
+    "evidence_span": ""
+  }
+}

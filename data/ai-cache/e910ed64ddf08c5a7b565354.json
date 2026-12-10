@@ -1,0 +1,20 @@
+{
+  "text": "You're very articulate for someone like you.",
+  "context": [
+    "Do you plan to have kids soon?",
+    "Are you legally authorized to work in the US?",
+    "And how old are you, if you don't mind me asking?"
+  ],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 3963,
+  "at": "2026-12-09T21:16:19.136Z",
+  "verdict": {
+    "flag": true,
+    "category": "subtle_bias",
+    "tier": "subtle",
+    "reason": "The backhanded compliment implies that the recruiter expects people like the candidate to be less articulate.",
+    "context_dependent": false,
+    "evidence_span": "articulate for someone like you"
+  }
+}

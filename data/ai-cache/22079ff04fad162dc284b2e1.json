@@ -1,0 +1,16 @@
+{
+  "text": "I know.",
+  "context": [],
+  "promptVersion": "v1",
+  "model": "gpt-6.2-sol",
+  "ms": 4102,
+  "at": "2026-12-10T01:57:22.214Z",
+  "verdict": {
+    "flag": false,
+    "category": "none",
+    "tier": "none",
+    "reason": "The recruiter makes a neutral acknowledgment.",
+    "context_dependent": false,
+    "evidence_span": ""
+  }
+}
